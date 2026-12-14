@@ -39,7 +39,7 @@
       svg+=`<polyline points="${points.join(' ')}" fill="none" stroke="${axis?'#789363':'#436c4e'}" stroke-width="${axis?.65:.85}" opacity="${axis?.56:.78}"/>`;
     }
     const peak=project(-.45,-.4,height(-.45,-.4));
-    svg+=`<circle cx="${peak[0]}" cy="${peak[1]}" r="4" fill="#284e39"/><circle cx="${peak[0]}" cy="${peak[1]}" r="9" fill="none" stroke="#628353" stroke-width=".8"/><path d="M${peak[0]+10} ${peak[1]}h58l18 -24h45" fill="none" stroke="#8fa47c" stroke-width=".7"/><text x="${peak[0]+91}" y="${peak[1]-31}" fill="#627454" font-family="Arial" font-size="7" letter-spacing="1.3">f(x, y)</text>`;
+    svg+=`<circle cx="${peak[0]}" cy="${peak[1]}" r="4" fill="#284e39"/><circle cx="${peak[0]}" cy="${peak[1]}" r="9" fill="none" stroke="#628353" stroke-width=".8"/>`;
     $('#landscape').innerHTML=svg;
   }
   landscape();
