@@ -13,7 +13,7 @@ window.PORTFOLIO = {
   intro: "At TD Insurance, I built a model that reduced manual claims reviews by 20%. At Dragonfly, I used SQL to analyze over 1.7 million delivery records and help managers plan routes and staffing.",
   about: [
     "I split my time between Montréal and Pine Brook, New Jersey. I’m completing a B.A. in Statistics with a Computer Science minor at McGill and expect to graduate in 2027.",
-    "Games and music give me questions to work on. I’ve studied Steam reviews, tried to predict Rocket League match outcomes and built a playlist recommender. I like giving people a way to explore the results for themselves.",
+    "I use games and music to explore how people make choices. I’ve studied what players criticize in games they still recommend and built a playlist recommender that predicts which songs a listener might save.",
     "I’ve also worked as a data analyst intern at TD Insurance and Dragonfly, using SQL, predictive models, and dashboards to answer questions about claims and delivery operations."
   ],
   education: {
@@ -44,9 +44,9 @@ window.PORTFOLIO = {
   projects: [
     {
       id: "game-sentiment", title: "Game Sentiment Intelligence", category: "AI & ML", featured: true,
-      label: "Steam review sentiment and forecasting", visual: "sentiment", status: "Interactive study", access: "Public demo",
+      label: "Steam review sentiment and forecasting", visual: "sentiment", status: "Interactive study", access: "Public source",
       description: "I analyzed 3,840 Steam reviews to see whether complaints in the text could improve next week’s recommendation forecast.",
-      tags: ["Python", "PyTorch", "CUDA", "FastAPI"], repository: null,
+      tags: ["Python", "PyTorch", "CUDA", "FastAPI"], repository: "https://github.com/EdwardLai32/Game-Sentiment-Intelligence",
       demo: "sentiment/", guide: "assets/Game-Sentiment-Guide.pdf",
       question: "When players recommend a game but complain about it, is that an early warning about future ratings?",
       approach: "I used RoBERTa to score whole reviews and individual phrases about nine topics. Each game has its own regression model that learns from past forecast errors. I compared it with a simple prediction based on the previous four weeks of ratings.",
@@ -75,16 +75,6 @@ window.PORTFOLIO = {
       highlights: ["Synthetic benchmark ROC AUC of 0.759, with a 95% confidence interval of [0.733, 0.784].", "A simulated A/B test across 8,000 sessions showed an 87% relative improvement in add-rate over the popularity baseline.", "Bootstrap intervals, probability calibration, and ranking metrics make uncertainty visible."],
       image: "assets/spotify-roc.png", imageAlt: "ROC curve from the Spotify Playlist Analyzer synthetic benchmark",
       note: "Benchmark and A/B results are synthetic experiments, not measured production uplift. Real Spotify access and audio-feature coverage are limited by the connected services."
-    },
-    {
-      id: "game-intelligence", title: "Game Intelligence", category: "AI & ML", featured: false,
-      label: "Rocket League match analysis", visual: "game", status: "In development", access: "Local project",
-      description: "Studying Rocket League match outcomes through behavioral features, explainable models, and temporal deep learning.",
-      tags: ["PyTorch", "XGBoost", "SHAP"], repository: null,
-      question: "How early can gameplay patterns help predict who wins?",
-      approach: "The pipeline converts RLCS replay timeseries into game-, player-, and frame-level tables. Behavioral features capture movement, positioning, and boost usage. I compare feature-based models with MLP and LSTM models trained on sequences.",
-      highlights: ["Analyzed 2,089 retained games from RLCS season 2025.", "On the held-out split, XGBoost reached 0.937 ROC AUC using the first 180 seconds plus the score at that cutoff.", "The LSTM reached 0.979 ROC AUC in the same first-180-seconds setting."],
-      note: "Results describe the documented season split, not live match forecasting. Player embeddings, coaching, replay uploads, and cross-season studies remain planned."
     },
     {
       id: "margin", title: "Margin", category: "Software", featured: false,
