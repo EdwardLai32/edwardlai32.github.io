@@ -45,7 +45,7 @@ svg { display: block; width: 100%; height: auto; }
 .header-inner nav { display: flex; align-items: center; gap: 28px; font-size: 14px; }
 .header-inner nav a { display: inline-flex; align-items: center; min-height: 44px; }
 .header-inner nav a:hover { color: var(--blue); }
-.nav-resume { gap: 8px; }
+.nav-cv { gap: 8px; }
 
 /* Keep the generative illustration, with a more casual paper treatment. */
 .hero { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 62px; padding-block: 78px 64px; }
@@ -129,9 +129,9 @@ h2 { font-size: 34px; line-height: 1.2; letter-spacing: -1px; }
 .skill-row h4 { font-size: inherit; font-weight: 500; margin: 0; }
 .skill-row p { color: var(--muted); line-height: 1.8; }
 
-.resume-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
-.resume-download { border: 1px solid #c8ccd4; }
-.resume-download:hover { background: #eceef3; }
+.cv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.cv-download { border: 1px solid #c8ccd4; }
+.cv-download:hover { background: #eceef3; }
 .experience-item { display: grid; grid-template-columns: 43px 195px minmax(0, 1fr); gap: 22px; padding-block: 29px; border-top: 1px solid var(--line); }
 .experience-item:last-child { border-bottom: 1px solid var(--line); }
 .company-mark { display: flex; align-items: center; justify-content: center; height: 40px; width: 40px; background: #e6ecdf; color: #49633f; border-radius: 7px; font-size: 18px; font-weight: 600; letter-spacing: -1px; }
@@ -277,7 +277,7 @@ dialog::backdrop { background: #242b3b99; backdrop-filter: blur(4px); }
   .experience-item { grid-template-columns: 40px minmax(0, 1fr); gap: 16px; padding-block: 25px; }
   .experience-detail { grid-column: 2; }
   .experience-period { margin-top: 6px; }
-  .resume-actions { gap: 10px 22px; }
+  .cv-actions { gap: 10px 22px; }
   .contact-section { padding-top: 4px; }
   .contact-inner { padding: 27px 25px 21px; }
   .contact-section h2 { font-size: 27px; }
@@ -294,7 +294,7 @@ dialog::backdrop { background: #242b3b99; backdrop-filter: blur(4px); }
 @media (max-width: 380px) {
   .container { padding-inline: 19px; }
   .header-inner nav { gap: 10px; font-size: 12px; }
-  .nav-resume { gap: 5px; }
+  .nav-cv { gap: 5px; }
   h1 { font-size: 61px; letter-spacing: -2.8px; }
   .hero-actions { gap: 10px 17px; }
   .hero-actions .button { padding-inline: 13px; gap: 12px; }
@@ -315,7 +315,7 @@ dialog::backdrop { background: #242b3b99; backdrop-filter: blur(4px); }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
-.hero .eyebrow,.hero-location,.nav-resume,.hero-actions .text-link{font-size:.91rem}
+.hero .eyebrow,.hero-location,.nav-cv,.hero-actions .text-link{font-size:.91rem}
 .hero-art figcaption,.art-topline{font-size:.80rem}
 .hero-intro{max-width:510px;line-height:1.68}
 .project-image.sentiment{background:#11242e}

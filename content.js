@@ -8,7 +8,7 @@ window.PORTFOLIO = {
   email: "edward.lai324@gmail.com",
   github: "https://github.com/EdwardLai32",
   linkedin: "https://www.linkedin.com/in/edward-c-lai/",
-  resume: "assets/Edward-Lai-Resume.pdf",
+  cv: "assets/Edward-Lai-CV.pdf",
   role: "Statistics at McGill University",
   intro: "At TD Insurance, I built a model that reduced manual claims reviews by 20%. At Dragonfly, I used SQL to analyze over 1.7 million delivery records and help managers plan routes and staffing.",
   about: [

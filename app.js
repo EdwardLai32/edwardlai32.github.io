@@ -16,7 +16,7 @@
   fill('[data-role]', data.role);
   fill('[data-intro]', data.intro);
   fill('[data-location]', data.location);
-  link('[data-resume]', data.resume);
+  link('[data-cv]', data.cv);
   link('[data-github]', data.github);
   link('[data-linkedin]', data.linkedin);
   link('[data-email]', `mailto:${data.email}`);
