@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://edwardlai32.github.io/">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Edward Lai's personal website. Statistics at McGill, projects in machine learning and data analysis, experience, and résumé.">
+  <meta property="og:title" content="Edward Lai — Statistics & Software">
+  <meta property="og:description" content="Explore Edward Lai’s work in forecasting, natural language processing and data analysis, including an interactive study of Steam reviews.">
+  <meta property="og:type" content="website">
+  <title>Edward Lai — Statistics & Software</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#" aria-label="Edward Lai, home"><span data-name>Edward Lai</span></a>
+      <nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a class="nav-resume" href="assets/Edward-Lai-Resume.pdf" data-resume target="_blank" rel="noopener">Résumé</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span data-role></span></p>
+        <h1 id="hero-title">Hi, I’m <span>Edward.</span></h1>
+        <p class="hero-intro" data-intro></p>
+        <div class="hero-actions"><a class="button primary" href="#work">View projects</a><a class="text-link" href="assets/Edward-Lai-Resume.pdf" data-resume target="_blank" rel="noopener">Résumé</a><a class="text-link" data-github target="_blank" rel="noopener">GitHub</a></div>
+        <p class="hero-location"><span data-location></span><span class="hero-graduation"><span class="small-divider" aria-hidden="true"></span>Graduating in 2027</span></p>
+      </div>
+      <figure class="hero-art">
+        <div class="art-topline"><span>Two Gaussian peaks</span><span>z = f(x, y)</span></div>
+        <svg id="landscape" viewBox="0 0 560 470" role="img" aria-labelledby="landscape-title"><title id="landscape-title">An abstract green wireframe landscape emerging from a field of data points</title></svg>
+        <figcaption>A surface I plotted in JavaScript.</figcaption>
+      </figure>
+    </section>
+    <section id="work" class="section container" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">Projects</h2><p>Selected work in natural language processing, modeling and recommendations.</p></div>
+      <div class="featured-grid" id="featured-projects"></div>
+      <div class="project-index">
+        <div class="index-heading"><h3>All projects <span id="project-total"></span></h3><div class="filters" role="group" aria-label="Filter projects" id="filters"></div></div>
+        <p class="index-status" id="filter-status" aria-live="polite" aria-atomic="true"></p>
+        <div id="project-list"></div>
+      </div>
+    </section>
+    <section id="about" class="about-section section" aria-labelledby="about-title">
+      <div class="container about-grid"><div><h2 id="about-title">About me</h2><div class="about-prose" id="about-prose"></div><a class="text-link" data-linkedin target="_blank" rel="noopener">LinkedIn</a></div><div class="about-side"><div class="education-card"><p class="eyebrow">Education</p><h3 id="school"></h3><p id="degree"></p><p id="minor"></p><div class="education-bottom"><span id="graduation"></span><span>Montréal, Canada</span></div></div><h3 class="skills-title">Tools I use</h3><div id="skills" class="skills"></div></div></div>
+    </section>
+    <section id="experience" class="section container" aria-labelledby="experience-title"><div class="section-heading"><h2 id="experience-title">Experience</h2><div class="resume-actions"><a class="text-link" href="assets/Edward-Lai-Resume.pdf" data-resume target="_blank" rel="noopener">View résumé</a><a class="button resume-download" href="assets/Edward-Lai-Resume.pdf" data-resume download="Edward-Lai-Resume.pdf">Download PDF</a></div></div><div id="experience-list"></div></section>
+    <section id="contact" class="contact-section container" aria-labelledby="contact-title"><div class="contact-inner"><div><h2 id="contact-title">Contact</h2><p>For project questions or opportunities,<br class="desktop-break"> you can reach me by email.</p></div><div class="contact-links"><a class="contact-email" data-email><span id="email-label"></span><span>z = f(x, y)</span></a><div class="social-links"><a data-github target="_blank" rel="noopener">GitHub</a><a data-linkedin target="_blank" rel="noopener">LinkedIn</a><button type="button" id="copy-email">Copy email <span aria-hidden="true">⧉</span></button></div><p id="copy-status" aria-live="polite"></p></div></div></section>
+  </main>
+  <footer class="container site-footer"><a class="footer-name" href="#">Edward Lai</a><p data-location>Montréal, QC · Pine Brook, NJ</p><span>© <span id="year"></span></span><a href="#" class="back-top">Back to top</a></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow">Project notes</span><button type="button" id="close-dialog" aria-label="Close project details">✕</button></div><div id="dialog-body"></div></dialog>
+  <noscript><div class="noscript-note">Enable JavaScript to explore the project index. You can also <a href="assets/Edward-Lai-Resume.pdf">download my résumé</a> or visit <a href="https://github.com/EdwardLai32">GitHub</a>.</div></noscript>
+</body>
+</html>
